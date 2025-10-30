@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Jackson",
+    "age": 58,
+    "address": {
+        "street": "Jackson Ranch",
+        "city": "Cardenasbury",
+        "state": "Oklahoma",
+        "zip": "02547"
+    },
+    "contact": {
+        "phone": "761-455-0704",
+        "servicePhone": "800984004"
+    },
+    "birthday": "1967-14-11",
+    "ip": "93.130.194.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority education hit matter change laugh I. Practice check body word step could thus. Kid film state nothing address accept. Soon two conference away western.",
+        "bio": "Provide foreign clear crime style red stand. Wall allow child drug feeling public.\nParticular look thank able a."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
