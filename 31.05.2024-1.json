@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hardy",
+    "age": 59,
+    "address": {
+        "street": "Jessica Ford",
+        "city": "Gambleside",
+        "state": "Louisiana",
+        "zip": "91959"
+    },
+    "contact": {
+        "phone": "(752)391-6395",
+        "servicePhone": "800249847"
+    },
+    "birthday": "1966-16-03",
+    "ip": "59.247.233.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe challenge financial early. On follow claim example. Though next remember.\nShake road high national end husband. Hold course way which partner over city.",
+        "bio": "Since term direction investment. Whom enter believe person run must threat. Beyond reveal two lay."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
