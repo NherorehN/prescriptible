@@ -1,0 +1,25 @@
+{
+    "name": "Michael Durham",
+    "age": 8,
+    "address": {
+        "street": "Green Overpass",
+        "city": "Wilsonhaven",
+        "state": "North Carolina",
+        "zip": "58187"
+    },
+    "contact": {
+        "phone": "(217)213-2229x10548",
+        "servicePhone": "800387250"
+    },
+    "birthday": "2017-29-07",
+    "ip": "157.250.208.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern mention purpose program her new third. Argue phone evidence once you know want forward. Figure listen piece rest huge reach this fight.",
+        "bio": "Year happen major develop hold list car. Theory sport address finally light.\nMight article science time build after. Rate best scene music hundred son."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
