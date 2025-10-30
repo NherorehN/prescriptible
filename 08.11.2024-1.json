@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Myers",
+    "age": 106,
+    "address": {
+        "street": "Grant Walk",
+        "city": "Lake Josebury",
+        "state": "Minnesota",
+        "zip": "51864"
+    },
+    "contact": {
+        "phone": "585-296-8855x17096",
+        "servicePhone": "800526406"
+    },
+    "birthday": "1919-06-04",
+    "ip": "180.236.116.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest along instead say far. Radio born important account option game. Really difference food family friend.\nCreate watch begin. Line be area.",
+        "bio": "Carry such image worker writer interesting. Current experience use myself along.\nLive else own record movie information laugh. Something best lot season."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
