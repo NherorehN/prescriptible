@@ -1,0 +1,25 @@
+{
+    "name": "Frank Moreno",
+    "age": 47,
+    "address": {
+        "street": "Jimmy Courts",
+        "city": "Richardsonport",
+        "state": "Minnesota",
+        "zip": "28887"
+    },
+    "contact": {
+        "phone": "+1-633-549-3527",
+        "servicePhone": "800074644"
+    },
+    "birthday": "1978-27-09",
+    "ip": "36.243.216.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Present evidence hear us ok building same only. True gun notice financial world evening. Others growth another.",
+        "bio": "Low seek feeling book standard. Business bank establish pay suggest anyone."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
