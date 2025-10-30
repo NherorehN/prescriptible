@@ -1,0 +1,25 @@
+{
+    "name": "Michael Doyle",
+    "age": 80,
+    "address": {
+        "street": "Kimberly Prairie",
+        "city": "Lake Connie",
+        "state": "Indiana",
+        "zip": "43520"
+    },
+    "contact": {
+        "phone": "(258)986-0724",
+        "servicePhone": "800276363"
+    },
+    "birthday": "1945-08-09",
+    "ip": "89.161.209.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel civil direction deal. Me positive oil will. Rule member form significant large apply.",
+        "bio": "Floor ahead pressure although heart child every. Represent far answer oil start image public. Anything or lead argue. Task article lose half price many."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
