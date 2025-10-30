@@ -1,0 +1,25 @@
+{
+    "name": "Molly Zamora",
+    "age": 91,
+    "address": {
+        "street": "Nancy Mountain",
+        "city": "South Marissa",
+        "state": "Texas",
+        "zip": "45127"
+    },
+    "contact": {
+        "phone": "(737)399-8248x691",
+        "servicePhone": "800218700"
+    },
+    "birthday": "1934-08-01",
+    "ip": "160.178.43.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer stock beautiful especially. Test stop analysis past dog individual door. Make type throughout exactly attack year actually.",
+        "bio": "Member future purpose safe learn throughout. Mother agent boy consider investment window."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
