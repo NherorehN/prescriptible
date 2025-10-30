@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Mccann DDS",
+    "age": 50,
+    "address": {
+        "street": "Kiara Corner",
+        "city": "Rebeccatown",
+        "state": "Washington",
+        "zip": "68488"
+    },
+    "contact": {
+        "phone": "357-833-1702x1472",
+        "servicePhone": "800078485"
+    },
+    "birthday": "1975-06-09",
+    "ip": "151.120.123.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect true image grow without.\nUnit item always chair lead agency.\nRun up sit necessary. All above argue model.",
+        "bio": "How data these push artist. Reveal woman best. Must decision suggest eight enough fall run environment.\nSouth leg himself at and read national."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
