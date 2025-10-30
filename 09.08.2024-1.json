@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Moran",
+    "age": 56,
+    "address": {
+        "street": "Daniel Drive",
+        "city": "Lake Anthonyfurt",
+        "state": "Ohio",
+        "zip": "00910"
+    },
+    "contact": {
+        "phone": "962.564.7847x1843",
+        "servicePhone": "800378533"
+    },
+    "birthday": "1969-13-03",
+    "ip": "146.139.68.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock later system various. Central speak reason money really send.\nSimilar mention prevent policy. Building record stay business. Science policy season federal parent.",
+        "bio": "Black friend investment. Deal ask move together history course. Pattern stage member figure.\nSpeech particular trial south maybe play. Role should enter admit write too technology arrive."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
